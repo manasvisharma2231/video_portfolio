@@ -10,10 +10,10 @@ const projectsData = [
     longDesc: "HeatWise is a geospatial analytics platform designed to visualize and mitigate urban heat islands. It features a high-performance GIS tile-server architecture powered by FastAPI and Google Earth Engine to stream real-time environmental rasters (LULC, NDVI, NDBI). Additionally, it integrates a machine learning prediction engine to simulate and evaluate various urban heat mitigation strategies based on live weather patterns and satellite data.",
     techStack: ["Python", "FastAPI", "React", "Next.js", "TypeScript", "Scikit-learn", "Google Earth Engine", "Open-Meteo"],
     features: [
-      "Engineered high-performance GIS tile-server streaming LULC, NDVI, and NDBI rasters.",
-      "Real-time point-based analysis ML engine simulating local heat mitigation strategies.",
-      "Integrated Open-Meteo API for real-time local weather forecasts and environmental calculations.",
-      "Designed an intuitive interactive web interface using React/Next.js and TypeScript."
+      "Engineered a high-performance GIS tile-server architecture using FastAPI and Google Earth Engine to stream real-time environmental rasters (LULC, NDVI, NDBI).",
+      "Developed a machine learning prediction engine performing real-time point-based analysis to simulate heat mitigation strategies from live weather and satellite data.",
+      "Integrated Open-Meteo for live weather inputs alongside satellite data.",
+      "Built the interactive web interface with React, Next.js, and TypeScript."
     ],
     links: {
       github: "https://github.com/manasvisharma2231/HeatWise",
@@ -26,13 +26,12 @@ const projectsData = [
     title: "Valora: SOS Shield Network",
     subtitle: "Autonomous Biometric Safety & Real-time CV",
     shortDesc: "A biometric safety system utilizing computer vision and WebSockets to detect emergency distress gestures and broadcast evidence.",
-    longDesc: "Valora is an autonomous emergency response network utilizing computer vision to detect emergency distress gestures in real-time. It runs on optimized YOLOv8 and MediaPipe models to recognize specific distress indicators with high precision. Once triggered, the system utilizes a custom Spatial-Temporal Hand-Locking algorithm integrated with WebSockets to broadcast live video and audio evidence directly to police terminals.",
+    longDesc: "Valora is an autonomous emergency response network utilizing computer vision to detect emergency distress gestures in real-time. It uses YOLOv8, MediaPipe, and OpenCV to recognize distress gestures with high accuracy. A Spatial-Temporal Hand-Locking algorithm integrated with WebSockets enables instant evidence broadcasting directly to police terminals.",
     techStack: ["Python", "FastAPI", "React", "OpenCV", "MediaPipe", "YOLOv8", "WebSockets"],
     features: [
-      "Real-time gesture recognition achieving high accuracy under varying light and angle conditions.",
-      "Proprietary Spatial-Temporal Hand-Locking algorithm preventing false positives in motion tracking.",
-      "Instant data streaming pipelines built with WebSockets for sub-second terminal notifications.",
-      "Comprehensive local dashboard for security personnel and police operations."
+      "Built an autonomous biometric safety system using real-time computer vision to detect emergency distress gestures with high accuracy.",
+      "Implemented a Spatial-Temporal Hand-Locking algorithm integrated with WebSockets for instant evidence broadcasting to police terminals.",
+      "Backend services built with FastAPI and a React front end."
     ],
     links: {
       github: "https://github.com/manasvisharma2231/HOF-Zenith",
@@ -45,13 +44,13 @@ const projectsData = [
     title: "Apheresis Blood Bank System",
     subtitle: "High-Concurrency Healthcare Logistics",
     shortDesc: "A medical platform managing complex donor workflows, RESTful endpoints, and database scalability for critical requests.",
-    longDesc: "Apheresis is a robust medical logistics platform designed to coordinate high-frequency blood donor workflows. Built with Java and Spring Boot, the platform streamlines medical requests, matching algorithms, and donor logging. It exposes secure, high-throughput REST APIs secured with JWT authentication and runs on optimized PostgreSQL query configurations, ensuring 99.9% availability for critical operations.",
+    longDesc: "Apheresis is a robust medical logistics platform designed to coordinate high-frequency blood donor workflows. Built with Java, Spring Boot, and PostgreSQL, the platform streamlines apheresis donor workflows and medical requests. It exposes secure RESTful APIs with JWT-based authentication and optimized database schemas, designed to guarantee 99.9% system uptime.",
     techStack: ["Java", "Spring Boot", "PostgreSQL", "React", "RESTful APIs", "JWT Auth"],
     features: [
-      "Architected high-concurrency donor workflows reducing wait-times and dispatch lag.",
-      "Secured all medical request endpoints using stateless JWT-based authentication tokens.",
-      "Optimized database schema indexing and query structures to maintain 99.9% uptime.",
-      "Reactive admin dashboard providing log tracking and automated notifications."
+      "Architected a high-concurrency platform to manage complex apheresis donor workflows, improving logistical efficiency for medical requests.",
+      "Designed secure RESTful API endpoints with JWT-based authentication.",
+      "Optimized database schemas to guarantee 99.9% system uptime.",
+      "React front end on a Spring Boot + PostgreSQL backend."
     ],
     links: {
       github: "https://github.com/manasvisharma2231/Apheresis",

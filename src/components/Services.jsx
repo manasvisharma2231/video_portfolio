@@ -77,7 +77,7 @@ const Services = () => {
       ref={containerRef}
       className="bg-white pt-24 pb-32 px-6 md:px-12 w-full relative overflow-hidden font-sans bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px]"
     >
-      <div className="max-w-6xl mx-auto relative md:h-[1350px]">
+      <div className="max-w-6xl mx-auto relative md:h-[2150px]">
         
         {/* Header Content */}
         <div data-aos="fade-up" className="md:absolute top-10 left-0 md:w-[450px] z-20 mb-16 md:mb-0">
@@ -93,19 +93,19 @@ const Services = () => {
             </svg>
           </h2>
           <p className="text-gray-500 text-base md:text-lg max-w-sm font-medium leading-relaxed">
-            A track record of academic excellence, impactful contributions to the open-source community, hackathon success, and rigorous algorithmic problem solving.
+            A track record of academic excellence, a national semiconductor scholarship, open-source contributions, community leadership, and rigorous algorithmic problem solving.
           </p>
         </div>
 
         {/* Desktop SVG Animated Dashed Line */}
         <svg 
-          className="hidden md:block absolute top-0 left-0 w-full h-[1350px] pointer-events-none z-0" 
-          viewBox="0 0 1000 1350" 
+          className="hidden md:block absolute top-0 left-0 w-full h-[2150px] pointer-events-none z-0" 
+          viewBox="0 0 1000 2150" 
           preserveAspectRatio="none"
         >
           {/* Faint background path (optional guide) */}
           <path 
-            d="M 650,200 C 400,300 200,400 300,600 C 400,800 750,750 700,950 C 650,1150 400,1150 300,1200" 
+            d="M 650,200 C 400,300 200,400 300,620 C 400,820 750,760 700,1000 C 650,1200 300,1150 300,1380 C 300,1580 750,1500 700,1720 C 650,1900 400,1950 300,2050" 
             fill="none" 
             stroke="#cbd5e1" 
             strokeWidth="2" 
@@ -115,7 +115,7 @@ const Services = () => {
           {/* Mask to reveal the dashed path based on scroll */}
           <mask id="path-mask">
             <motion.path 
-              d="M 650,200 C 400,300 200,400 300,600 C 400,800 750,750 700,950 C 650,1150 400,1150 300,1200" 
+              d="M 650,200 C 400,300 200,400 300,620 C 400,820 750,760 700,1000 C 650,1200 300,1150 300,1380 C 300,1580 750,1500 700,1720 C 650,1900 400,1950 300,2050" 
               fill="none" 
               stroke="white" 
               strokeWidth="20" 
@@ -125,7 +125,7 @@ const Services = () => {
 
           {/* The actual dashed line that gets revealed */}
           <path 
-            d="M 650,200 C 400,300 200,400 300,600 C 400,800 750,750 700,950 C 650,1150 400,1150 300,1200" 
+            d="M 650,200 C 400,300 200,400 300,620 C 400,820 750,760 700,1000 C 650,1200 300,1150 300,1380 C 300,1580 750,1500 700,1720 C 650,1900 400,1950 300,2050" 
             fill="none" 
             stroke="black" 
             strokeWidth="2" 
@@ -175,8 +175,8 @@ const Services = () => {
           
           <TagCard 
             number="01"
-            title="Academic Excellence"
-            text="Honored by Chief Minister Yogi Adityanath for top-tier performance in national board examinations, recognizing exceptional academic diligence and drive."
+            title="NXP WIT Scholar"
+            text="Selected among the Top 75 women engineering students nationwide for the NXP Women in Tech (WIT) Batch 5 — a 1-year specialized semiconductor design, VLSI, and embedded systems program with an INR 50,000 scholarship."
             className="md:absolute md:top-[10px] md:right-[5%] lg:right-[10%] rotate-2 md:rotate-6"
             aosType="fade-left"
             aosDelay="100"
@@ -186,8 +186,8 @@ const Services = () => {
 
           <TagCard 
             number="02"
-            title="Open Source & GSSoC"
-            text="Active contributor to GirlScript Summer of Code (GSSoC) 2026, MissionSakhi, and PlanWise; resolved critical frontend and backend issues to boost codebase scalability."
+            title="Academic Excellence"
+            text="Honored by Chief Minister Yogi Adityanath for top-tier performance in national board examinations, including All India Rank 3 in Class X (99.4%)."
             className="md:absolute md:top-[450px] md:left-[5%] lg:left-[10%] -rotate-2 md:-rotate-6"
             aosType="fade-right"
             aosDelay="200"
@@ -197,9 +197,9 @@ const Services = () => {
 
           <TagCard 
             number="03"
-            title="FOSS Champion"
-            text="Ranked 4th out of 200+ developers in IIIT Lucknow FOSS Weekend. Built scalable open-source solutions and modules under intense, time-pressured environments."
-            className="md:absolute md:top-[700px] md:right-[5%] lg:right-[15%] rotate-1 md:rotate-3"
+            title="Open Source & GSSoC"
+            text="Contributor to GirlScript Summer of Code (GSSoC) 2026, MissionSakhi, and PlanWise; resolved critical issues and improved codebase scalability."
+            className="md:absolute md:top-[740px] md:right-[5%] lg:right-[15%] rotate-1 md:rotate-3"
             aosType="fade-left"
             aosDelay="300"
             pathLength={pathLength}
@@ -208,11 +208,33 @@ const Services = () => {
 
           <TagCard 
             number="04"
-            title="Competitive Coding"
-            text="CodeChef 2-Star programmer and consistent contributor to algorithmic problem-solving platforms, actively participating in ICPC-level coding contests."
-            className="md:absolute md:top-[1050px] md:left-[15%] lg:left-[25%] -rotate-1 md:-rotate-3"
+            title="FOSS Champion"
+            text="Ranked 4th among 200+ participants in IIIT Lucknow FOSS Weekend, developing scalable open-source solutions under time pressure."
+            className="md:absolute md:top-[1080px] md:left-[15%] lg:left-[25%] -rotate-1 md:-rotate-3"
             aosType="fade-right"
             aosDelay="400"
+            pathLength={pathLength}
+            containerRef={containerRef}
+          />
+
+          <TagCard 
+            number="05"
+            title="Competitive Coding"
+            text="CodeChef 2-Star programmer and consistent participant in ICPC-level contests, and an active contributor to algorithmic problem-solving platforms."
+            className="md:absolute md:top-[1400px] md:right-[5%] lg:right-[12%] rotate-2 md:rotate-3"
+            aosType="fade-left"
+            aosDelay="500"
+            pathLength={pathLength}
+            containerRef={containerRef}
+          />
+
+          <TagCard 
+            number="06"
+            title="Positions of Responsibility"
+            text="Member, ML Wing at GDG. Member, FOSS Wing at Axios, IIIT Lucknow. Member, Women in Tech at IIIT Lucknow."
+            className="md:absolute md:top-[1720px] md:left-[8%] lg:left-[15%] -rotate-2 md:-rotate-3"
+            aosType="fade-right"
+            aosDelay="600"
             pathLength={pathLength}
             containerRef={containerRef}
           />
@@ -221,7 +243,7 @@ const Services = () => {
           <div 
             data-aos="fade-in" 
             data-aos-delay="600"
-            className="hidden md:block absolute top-[1250px] left-[60%] font-['Caveat',cursive] text-3xl text-gray-600 rotate-6"
+            className="hidden md:block absolute top-[2060px] left-[58%] font-['Caveat',cursive] text-3xl text-gray-600 rotate-6"
           >
             And the journey continues!
           </div>
